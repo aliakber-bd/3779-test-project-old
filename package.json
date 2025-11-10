@@ -1,0 +1,19 @@
+{
+  "name": "vulnerable-test-project",
+  "version": "1.0.0",
+  "description": "Test project with vulnerable dependencies for BlackDuck SCA testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lodash": "4.17.15",
+    "axios": "0.18.0"
+  },
+  "devDependencies": {},
+  "keywords": ["test", "vulnerable", "blackduck", "security"],
+  "author": "BlackDuck Test",
+  "license": "ISC"
+}
